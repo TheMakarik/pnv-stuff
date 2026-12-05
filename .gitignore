@@ -1,6 +1,6 @@
 ## Сборка и артефакты
-build/stage/
-artifacts/
+clr-template/build/stage/
+clr-template/artifacts/
 
 ## IDE
 .idea/
