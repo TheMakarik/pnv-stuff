@@ -1,6 +1,6 @@
 # Pnv.Web
 
-Веб-приложение на ASP.NET Core Minimal API (.NET 10, C# 14).
+Веб-приложение на ASP.NET Core Minimal API.
 
 ## Запуск
 

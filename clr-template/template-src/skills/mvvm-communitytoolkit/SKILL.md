@@ -19,7 +19,7 @@ public abstract class ViewModelBase : ObservableObject;
 
 ## Свойства
 
-Используй `[ObservableProperty]` на `partial`-свойствах (C# 14).
+Используй `[ObservableProperty]` на `partial`-свойствах (C# 14+).
 Не пиши `SetProperty` вручную.
 
 ```csharp

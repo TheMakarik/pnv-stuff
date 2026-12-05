@@ -3,6 +3,20 @@
   "icon": "icon.png",
   "symbolInfo": [
     {
+      "id": "DotnetPlatform",
+      "name": {
+        "text": "Платформа .NET"
+      },
+      "isVisible": true
+    },
+    {
+      "id": "CSharpVersion",
+      "name": {
+        "text": "Версия C#"
+      },
+      "isVisible": true
+    },
+    {
       "id": "Di",
       "name": {
         "text": "Использовать внедрение зависимостей"

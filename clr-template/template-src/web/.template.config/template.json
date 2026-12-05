@@ -6,7 +6,7 @@
     "AspNetCore",
     "C#"
   ],
-  "description": "Веб-приложение на ASP.NET Core Minimal API (.NET 10, C# 14) с выбором фронтенда, архитектуры, EF Core (PostgreSQL), Serilog, user-секретов, Docker, тестов и скиллов.",
+  "description": "Веб-приложение на ASP.NET Core Minimal API с выбором платформы .NET, версии C#, фронтенда, архитектуры, EF Core (PostgreSQL), Serilog, user-секретов, Docker, тестов и скиллов.",
   "groupIdentity": "Pnv.Templates.Web",
   "identity": "Pnv.Templates.Web",
   "name": "ПНВ: ВебПриложение",
@@ -19,6 +19,48 @@
     "type": "project"
   },
   "symbols": {
+    "DotnetPlatform": {
+      "type": "parameter",
+      "datatype": "choice",
+      "allowMultipleValues": false,
+      "description": "Целевая платформа .NET.",
+      "choices": [
+        {
+          "choice": "net10.0",
+          "description": ".NET 10",
+          "displayName": ".NET 10"
+        },
+        {
+          "choice": "net11.0",
+          "description": ".NET 11",
+          "displayName": ".NET 11"
+        }
+      ],
+      "defaultValue": "net10.0",
+      "replaces": "TargetFrameworkToken",
+      "displayName": "Платформа .NET"
+    },
+    "CSharpVersion": {
+      "type": "parameter",
+      "datatype": "choice",
+      "allowMultipleValues": false,
+      "description": "Версия языка C#.",
+      "choices": [
+        {
+          "choice": "14.0",
+          "description": "C# 14",
+          "displayName": "C# 14"
+        },
+        {
+          "choice": "15.0",
+          "description": "C# 15",
+          "displayName": "C# 15"
+        }
+      ],
+      "defaultValue": "14.0",
+      "replaces": "LangVersionToken",
+      "displayName": "Версия C#"
+    },
     "Frontend": {
       "type": "parameter",
       "datatype": "choice",

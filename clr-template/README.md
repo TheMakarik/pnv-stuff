@@ -1,8 +1,9 @@
 # Pnv.Templates — .NET-шаблоны проектов
 
-Пакет шаблонов `dotnet new` для быстрых стартов под `.NET 10` / `C# 14` с русскими
-именами в IDE (JB Rider, Visual Studio). Все шаблоны генерируют рабочее решение
-сборкой с нуля и сопровождаются скиллами для ИИ-агентов (OpenCode / Claude Code).
+Пакет шаблонов `dotnet new` для быстрых стартов под `.NET 10`/`.NET 11` и
+`C# 14`/`C# 15` с русскими именами в IDE (JB Rider, Visual Studio). Все шаблоны
+генерируют рабочее решение сборкой с нуля и сопровождаются скиллами для
+ИИ-агентов (OpenCode / Claude Code).
 
 | Шаблон | shortName | Что генерирует |
 |---|---|---|
@@ -17,7 +18,7 @@
 ```bash
 pwsh build/pack.ps1 -Install              # собрать и установить
 # или только установить уже собранный:
-dotnet new install artifacts/Pnv.Templates.2026.0.1.nupkg
+dotnet new install artifacts/Pnv.Templates.2026.0.2.nupkg
 ```
 
 После установки шаблоны видны в `dotnet new list` и в New Solution в IDE.
@@ -25,13 +26,16 @@ dotnet new install artifacts/Pnv.Templates.2026.0.1.nupkg
 
 ## Опции шаблонов
 
-Регистр CLI-опций важен: `--ApiClient`, `--Architecture`, `--Frontend`, `--Docker`,
-`--SkipRestore` (у десктопного шаблона restore-флаг — `--no-restore`).
+Регистр CLI-опций важен: `--DotnetPlatform`, `--CSharpVersion`, `--ApiClient`,
+`--Architecture`, `--Frontend`, `--Docker`, `--SkipRestore` (у десктопного
+шаблона restore-флаг — `--no-restore`).
 
 ### pnv-desktop — ПНВ: ДесктопПриложение
 
 | Опция | CLI | Значения | По умолчанию |
 |---|---|---|---|
+| Платформа .NET | `--DotnetPlatform` | `net10.0` / `net11.0` | `net10.0` |
+| Версия C# | `--CSharpVersion` | `14.0` / `15.0` | `14.0` |
 | Внедрение зависимостей | `--Di` | `None` / `Hosting` / `HostingScrutor` | `Hosting` |
 | MVVM Framework | `--Mvvm` | `CommunityToolkit` / `ReactiveUI` | `CommunityToolkit` |
 | Версия AvaloniaUI | `--AvaloniaVersion` | 12.0.4 … 12.1.5 | `12.1.5` |
@@ -46,6 +50,8 @@ dotnet new install artifacts/Pnv.Templates.2026.0.1.nupkg
 
 | Опция | CLI | Значения | По умолчанию |
 |---|---|---|---|
+| Платформа .NET | `--DotnetPlatform` | `net10.0` / `net11.0` | `net10.0` |
+| Версия C# | `--CSharpVersion` | `14.0` / `15.0` | `14.0` |
 | Архитектура | `--Architecture` | `LayeredSingle` / `LayeredSplit` / `CleanArchitecture` / `CleanArchitectureCqrs` | `CleanArchitectureCqrs` |
 | Фронтенд | `--Frontend` | `None` / `RazorPages` (+Vue/React) / `BlazorWasm` / `BlazorServer` / `React` / `Vue` | `RazorPages` |
 | EF Core (PostgreSQL) | `--EfCore` | true/false | `true` |
@@ -67,6 +73,8 @@ dotnet new install artifacts/Pnv.Templates.2026.0.1.nupkg
 
 | Опция | CLI | Значения | По умолчанию |
 |---|---|---|---|
+| Платформа .NET | `--DotnetPlatform` | `net10.0` / `net11.0` | `net10.0` |
+| Версия C# | `--CSharpVersion` | `14.0` / `15.0` | `14.0` |
 | Связка десктопа с API | `--ApiClient` | `None` (нет связки) / `HttpClient` / `Refit` | `HttpClient` |
 | Архитектура бэкенда | `--Architecture` | как у pnv-web | `CleanArchitectureCqrs` |
 | Фронтенд | `--Frontend` | как у pnv-web | `RazorPages` |

@@ -7,7 +7,7 @@
     "AspNetCore",
     "C#"
   ],
-  "description": "Комбо-решение: десктоп на AvaloniaUI (Desktop/) + API на ASP.NET Core Minimal API (Backend/) с веб-фронтендом (.NET 10, C# 14). Архитектура, EF Core и Serilog настраиваются раздельно для десктопа и бэкенда; десктоп связан с API (HttpClient или Refit).",
+  "description": "Комбо-решение: десктоп на AvaloniaUI (Desktop/) + API на ASP.NET Core Minimal API (Backend/) с веб-фронтендом. Платформа .NET и версия C# выбираются при создании; архитектура, EF Core и Serilog настраиваются раздельно для десктопа и бэкенда; десктоп связан с API (HttpClient или Refit).",
   "identity": "Pnv.Templates.Combo",
   "groupIdentity": "Pnv.Templates.Combo",
   "name": "ПНВ: Комбо",
@@ -20,6 +20,48 @@
     "type": "project"
   },
   "symbols": {
+    "DotnetPlatform": {
+      "type": "parameter",
+      "datatype": "choice",
+      "allowMultipleValues": false,
+      "description": "Целевая платформа .NET.",
+      "choices": [
+        {
+          "choice": "net10.0",
+          "description": ".NET 10",
+          "displayName": ".NET 10"
+        },
+        {
+          "choice": "net11.0",
+          "description": ".NET 11",
+          "displayName": ".NET 11"
+        }
+      ],
+      "defaultValue": "net10.0",
+      "replaces": "TargetFrameworkToken",
+      "displayName": "Платформа .NET"
+    },
+    "CSharpVersion": {
+      "type": "parameter",
+      "datatype": "choice",
+      "allowMultipleValues": false,
+      "description": "Версия языка C#.",
+      "choices": [
+        {
+          "choice": "14.0",
+          "description": "C# 14",
+          "displayName": "C# 14"
+        },
+        {
+          "choice": "15.0",
+          "description": "C# 15",
+          "displayName": "C# 15"
+        }
+      ],
+      "defaultValue": "14.0",
+      "replaces": "LangVersionToken",
+      "displayName": "Версия C#"
+    },
     "Frontend": {
       "type": "parameter",
       "datatype": "choice",
